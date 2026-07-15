@@ -230,11 +230,11 @@ const situationalSeeds: SeedItem[] = [
     intensity: 3,
   },
   {
-    text: "{name}{josa:subject} 썸 타는 거 아니고 심장 줄다리기 하는 거지 지금?",
-    tags: ["썸"],
+    text: "나 탈모 되면 책임져. {name} 매력에 헤어 나올 수가 없으니까.",
+    tags: ["썸", "말장난"],
     situation: ["썸"],
-    tone: ["가벼움", "능청"],
-    intensity: 2,
+    tone: ["직진", "능청"],
+    intensity: 3,
   },
   {
     text: "요즘 자꾸 웃는 이유 찾았어. {name} 때문이더라.",
@@ -259,11 +259,11 @@ const situationalSeeds: SeedItem[] = [
     usesName: false,
   },
   {
-    text: "{name}{josa:subject} 자꾸 다정해서 내가 혼자 의미 부여하게 되잖아.",
-    tags: ["썸"],
+    text: "제일 비싼 금이 뭐게? {name}랑 같이 있는 지금이야.",
+    tags: ["썸", "밈"],
     situation: ["썸"],
-    tone: ["다정함", "직진"],
-    intensity: 3,
+    tone: ["가벼움", "직진"],
+    intensity: 2,
   },
   {
     text: "썸은 무슨, 나는 거의 {name}{josa:object} 응원봉 들고 있다니까.",
@@ -273,21 +273,21 @@ const situationalSeeds: SeedItem[] = [
     intensity: 2,
   },
   {
-    text: "{name}{josa:topic} 은근한데 그래서 더 치명적이야.",
-    tags: ["썸"],
+    text: "{name}{josa:subject} 치과에서 일하면 잘 어울릴 것 같아. 보면 입을 다물 수가 없으니까.",
+    tags: ["썸", "칭찬"],
     situation: ["썸"],
-    tone: ["직진", "다정함"],
+    tone: ["가벼움", "능청"],
     intensity: 2,
   },
   {
     text: "요즘 내 알고리즘은 {name} 얘기만 추천해.", tags: ["썸", "알고리즘"], situation: ["썸"], tone: ["밈", "가벼움"], intensity: 1
   },
   {
-    text: "오늘은 그냥 말할게. {name}{josa:subject} 진짜 많이 좋다.",
-    tags: ["고백"],
+    text: "구리랑 텔루늄 합치는 실험 중이었어. {name}{josa:object} 보니까 자꾸 CUTE가 나와.",
+    tags: ["고백", "밈"],
     situation: ["고백 직전"],
-    tone: ["직진", "다정함"],
-    intensity: 4,
+    tone: ["직진", "밈"],
+    intensity: 3,
   },
   {
     text: "돌려 말하는 거 못 하겠다. 내 하루 제일 큰 변수는 항상 {name}야.",
@@ -297,18 +297,18 @@ const situationalSeeds: SeedItem[] = [
     intensity: 4,
   },
   {
-    text: "{name}{josa:topic} 웃을 때마다 내가 더 확신하게 돼.",
-    tags: ["고백"],
+    text: "{name}{josa:subject} 이중국적이라며? 한국이랑 천국.",
+    tags: ["고백", "밈"],
     situation: ["고백 직전"],
-    tone: ["직진", "다정함"],
+    tone: ["직진", "밈"],
     intensity: 3,
   },
   {
-    text: "이쯤 되면 숨기는 게 더 티 나. 나 {name} 좋아해.",
-    tags: ["고백"],
+    text: "택배 아저씨랑 다퉜어. 내 마음을 {name}{josa:object} 보내려는데 맞는 박스가 없대.",
+    tags: ["고백", "택배"],
     situation: ["고백 직전"],
-    tone: ["직진"],
-    intensity: 4,
+    tone: ["직진", "능청"],
+    intensity: 3,
   },
   {
     text: "{name}{josa:subject} 자꾸 생각나는 수준이 아니라 그냥 하루에 상주해.",
@@ -326,17 +326,17 @@ const situationalSeeds: SeedItem[] = [
     usesName: false,
   },
   {
-    text: "{name}{josa:topic} 좋아하냐고 물으면 애매하게 못 답하겠어. 너무 맞거든.",
-    tags: ["고백"],
+    text: "KT에서 지니 전량 회수했대. {name}{josa:subject} 미모가 GIGA 막혀서.",
+    tags: ["고백", "밈"],
     situation: ["고백 직전"],
-    tone: ["직진", "다정함"],
-    intensity: 4,
+    tone: ["직진", "밈"],
+    intensity: 3,
   },
   {
-    text: "내가 요즘 제일 솔직해지고 싶은 사람은 {name}야.",
+    text: "저기요, 어디 타는 냄새 안 나요? {name} 때문에 내 마음이 타고 있거든요.",
     tags: ["고백"],
     situation: ["고백 직전"],
-    tone: ["다정함", "직진"],
+    tone: ["직진", "능청"],
     intensity: 3,
   },
   {
@@ -346,7 +346,7 @@ const situationalSeeds: SeedItem[] = [
     text: "찍는 것마다 정답 되라고 내가 몰래 기도해둘게.", tags: ["시험", "응원"], situation: ["시험 응원"], tone: ["다정함"], intensity: 1, usesName: false
   },
   {
-    text: "{name}{josa:topic} 오늘도 잘할 사람이라 걱정보다 기대가 더 커.", tags: ["시험", "응원"], situation: ["시험 응원"], tone: ["다정함"], intensity: 1
+    text: "{name}{josa:subject} 오늘 찍신 강림. 찍는 것마다 다 정답일 예정이야.", tags: ["시험", "응원", "밈"], situation: ["시험 응원"], tone: ["가벼움", "다정함"], intensity: 1
   },
   {
     text: "시험지야 긴장해라. 오늘 {name} 만난다.", tags: ["시험", "응원"], situation: ["시험 응원"], tone: ["밈", "가벼움"], intensity: 1
@@ -355,10 +355,10 @@ const situationalSeeds: SeedItem[] = [
     text: "{name}{josa:subject} 푼 문제들은 다 스스로 정답 체크할 것 같아. 너무 확신형이라.", tags: ["시험", "응원"], situation: ["시험 응원"], tone: ["가벼움", "다정함"], intensity: 2
   },
   {
-    text: "잘 보고 오고, 끝나면 내가 제일 먼저 잘했다고 해줄게.", tags: ["시험", "응원"], situation: ["시험 응원"], tone: ["다정함"], intensity: 1, usesName: false
+    text: "오늘 {name}{josa:subject} 펜만 들면 정답이래. 필기구가 신탁 받았나 봐.", tags: ["시험", "응원", "밈"], situation: ["시험 응원"], tone: ["가벼움", "다정함"], intensity: 1
   },
   {
-    text: "{name}{josa:topic} 이미 충분히 잘하고 있어. 오늘은 침착하게만 가면 돼.", tags: ["시험", "응원"], situation: ["시험 응원"], tone: ["다정함"], intensity: 1
+    text: "알아서 맞고, 찍어서도 맞아. {name}{josa:subject} 오늘 그런 날이야.", tags: ["시험", "응원", "밈"], situation: ["시험 응원"], tone: ["가벼움", "다정함"], intensity: 1
   },
   {
     text: "문제보다 {name}{josa:subject} 더 차분할 걸? 그러니까 이긴 거야.", tags: ["시험", "응원"], situation: ["시험 응원"], tone: ["다정함", "가벼움"], intensity: 1
@@ -367,7 +367,7 @@ const situationalSeeds: SeedItem[] = [
     text: "자기 전에 {name} 생각하고 자면 좋은 꿈 확률 100퍼.", tags: ["자기 전"], situation: ["자기 전"], tone: ["가벼움", "다정함"], intensity: 2
   },
   {
-    text: "오늘 하루 수고했어. 마지막 생각이 {name}라서 좀 더 좋네.", tags: ["자기 전"], situation: ["자기 전"], tone: ["다정함"], intensity: 2
+    text: "{name} 증명사진 하나만 줘. 천장에 반짝반짝 붙여놓고 자게.", tags: ["자기 전", "사진"], situation: ["자기 전"], tone: ["능청", "다정함"], intensity: 2
   },
   {
     text: "{name}{josa:subject} 잘 자라는 말도 왜 이렇게 설레게 하지.", tags: ["자기 전"], situation: ["자기 전"], tone: ["다정함", "직진"], intensity: 2
@@ -382,7 +382,7 @@ const situationalSeeds: SeedItem[] = [
     text: "잘 자 한마디에 심장이 이렇게 바빠도 되나 싶다.", tags: ["자기 전"], situation: ["자기 전"], tone: ["다정함", "직진"], intensity: 3, usesName: false
   },
   {
-    text: "{name}{josa:subject} 오늘 내 생각 조금만 하고 자. 나는 많이 할 거니까.", tags: ["자기 전"], situation: ["자기 전"], tone: ["직진", "다정함"], intensity: 3
+    text: "오늘 천국 공휴일이야? {name} 같은 천사가 왜 여기 내려와 있어.", tags: ["자기 전", "밈"], situation: ["자기 전"], tone: ["다정함", "능청"], intensity: 2
   },
   {
     text: "오늘 하루 엔딩 멘트는 {name}한테 맡기고 싶네.", tags: ["자기 전"], situation: ["자기 전"], tone: ["가벼움", "다정함"], intensity: 2
